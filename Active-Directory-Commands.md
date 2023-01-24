@@ -15,3 +15,5 @@ dsquery subnet -name "Subnet" Command to find the LDAP path for the Site
 dsquery site -name "Site Name"
 
 Thanks If need more commands like this Please comment
+
+@ActiveDirectory 

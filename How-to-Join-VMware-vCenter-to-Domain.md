@@ -8,3 +8,5 @@ Joining to AD Domain:-example.com
 with Computer DNS Name:-vceter.exmaple.com
 
 Success
+
+@ActiveDirectory @VMWARE @ESXI @Vcenter
